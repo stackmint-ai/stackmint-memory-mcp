@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "ai.stackmint/memory",
   "title": "Stackmint Memory",
-  "description": "Shared, source-backed team memory for AI assistants, with OAuth Spaces and human sign-off.",
-  "version": "1.0.1",
+  "description": "Shared AI memory with ready-to-run Packs for sales pipeline, follow-ups and bug triage.",
+  "version": "1.0.2",
   "websiteUrl": "https://stackmint.ai/en/memory",
   "repository": {
     "url": "https://github.com/stackmint-ai/stackmint-memory-mcp",

@@ -1,4 +1,24 @@
-# Stackmint Memory MCP server
+# Stackmint Memory
+
+**Shared AI memory with ready-to-run Packs for your sales pipeline, follow-ups and bug triage, in Claude, ChatGPT, Gemini, Cursor and Slack.**
+
+What Claude saves, ChatGPT, Gemini, Cursor and Slackbot can read. Each deal, commitment or issue is one record with a link to where every fact came from, and changes to protected fields wait for a person to approve them in Stackmint Memory.
+
+## Start with a ready-to-run Pack
+
+| Pack | What it runs |
+|---|---|
+| AI-Native Revenue Engine | Account research, qualification, legal review, pricing approvals and customer handoff, with shared evidence. |
+| Commitments & Follow-up Radar | Who promised what, checked against the latest evidence, with one human-reviewed follow-up prepared. |
+| Product Intake, Bug Triage & Release Ops | Customer intake and incidents turned into deduplicated issues, release trains and reviewed changelogs. |
+| Customer Support & SLA Desk | Support cases prioritized with account context, with sensitive replies routed through human sign-off. |
+| ATS & Candidate Integrity Suite | Applicants qualified against job-relevant requirements, with a defended shortlist for hiring managers. |
+| Brand, Content & Launch Governance | Campaign briefs, brand and claim checks, and approval of exact launch copy. |
+| Vendor, Security & Spend Governance | Vendor security and data-access reviews, contract checks and spend exceptions routed to Finance. |
+
+Ask your assistant: "Preview the Commitments & Follow-up Radar Pack for my Space." It shows what the Pack adds, installs it only after you confirm, and saves its processes as drafts.
+
+## How it works
 
 Find decisions, commitments, and work records in the Stackmint Memory Spaces you authorize, with links to saved sources. Create or update typed records with facts and evidence you supply. Preview Starter Packs and install them into an authorized Space with new processes saved as drafts. Owners and Admins who grant the schema permission can also create collections and fields and save process drafts. New accounts get a Free workspace with one labelled sample record. OAuth grants are limited to the selected Spaces and your role, and a read-only grant lists only read-only tools. Publish processes and review changes that require human sign-off in Stackmint.
 

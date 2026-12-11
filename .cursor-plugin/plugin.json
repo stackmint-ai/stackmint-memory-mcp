@@ -1,8 +1,8 @@
 {
   "name": "stackmint-memory",
   "displayName": "Stackmint Memory",
-  "version": "1.0.0",
-  "description": "Governed shared memory, sourced records, and human-reviewed workflows across the Stackmint Memory Spaces you authorize.",
+  "version": "1.0.1",
+  "description": "Shared AI memory with ready-to-run Packs for sales pipeline, follow-ups and bug triage, across every assistant your team uses.",
   "author": {
     "name": "Stackmint Inc.",
     "email": "support@stackmint.ai"
