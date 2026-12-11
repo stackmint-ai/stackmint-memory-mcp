@@ -1,0 +1,21 @@
+{
+  "name": "stackmint-memory",
+  "displayName": "Stackmint Memory",
+  "version": "1.0.0",
+  "description": "Governed shared memory, sourced records, and human-reviewed workflows across the Stackmint Memory Spaces you authorize.",
+  "author": {
+    "name": "Stackmint Inc.",
+    "email": "support@stackmint.ai"
+  },
+  "homepage": "https://stackmint.ai/en/memory",
+  "repository": "https://github.com/stackmint-ai/stackmint-memory-mcp",
+  "license": "MIT",
+  "keywords": [
+    "memory",
+    "mcp",
+    "knowledge",
+    "crm",
+    "productivity"
+  ],
+  "logo": "assets/logo.png"
+}

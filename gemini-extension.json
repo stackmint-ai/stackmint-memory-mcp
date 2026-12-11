@@ -1,0 +1,11 @@
+{
+  "name": "stackmint-memory",
+  "version": "1.0.0",
+  "description": "Governed shared memory, sourced records, and human-reviewed workflows across the Stackmint Memory Spaces you authorize.",
+  "mcpServers": {
+    "stackmint-memory": {
+      "httpUrl": "https://mcp-memory.stackmint.ai/mcp/memory"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
