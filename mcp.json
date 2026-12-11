@@ -1,7 +1,7 @@
 {
   "mcpServers": {
     "stackmint-memory": {
-      "url": "https://mcp-memory.stackmint.ai/mcp/memory"
+      "url": "https://mcp-memory.stackmint.ai/mcp"
     }
   }
 }

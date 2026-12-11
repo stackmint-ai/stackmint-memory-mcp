@@ -4,7 +4,7 @@
   "description": "Governed shared memory, sourced records, and human-reviewed workflows across the Stackmint Memory Spaces you authorize.",
   "mcpServers": {
     "stackmint-memory": {
-      "httpUrl": "https://mcp-memory.stackmint.ai/mcp/memory"
+      "httpUrl": "https://mcp-memory.stackmint.ai/mcp"
     }
   },
   "contextFileName": "GEMINI.md"

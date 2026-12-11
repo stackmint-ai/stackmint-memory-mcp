@@ -3,7 +3,7 @@
   "name": "ai.stackmint/memory",
   "title": "Stackmint Memory",
   "description": "Shared, source-backed team memory for AI assistants, with OAuth Spaces and human sign-off.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://stackmint.ai/en/memory",
   "repository": {
     "url": "https://github.com/stackmint-ai/stackmint-memory-mcp",
@@ -12,7 +12,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://mcp-memory.stackmint.ai/mcp/memory"
+      "url": "https://mcp-memory.stackmint.ai/mcp"
     }
   ]
 }

@@ -4,7 +4,7 @@ Find decisions, commitments, and work records in the Stackmint Memory Spaces you
 
 Stackmint Memory is a hosted remote MCP server. There is nothing to install or run locally: connect your assistant to the URL below and sign in with OAuth. You choose which Memory Spaces each connection may use, and you can revoke it at any time in Stackmint Memory.
 
-- Server URL: `https://mcp-memory.stackmint.ai/mcp/memory`
+- Server URL: `https://mcp-memory.stackmint.ai/mcp`
 - Transport: Streamable HTTP
 - Authentication: OAuth 2.1 with PKCE. Clients register automatically (Client ID Metadata Documents or dynamic client registration). No API keys.
 - Registry name: `ai.stackmint/memory`
@@ -14,7 +14,7 @@ Stackmint Memory is a hosted remote MCP server. There is nothing to install or r
 **Cursor**: install Stackmint Memory from the Cursor Marketplace, or add this to `~/.cursor/mcp.json`:
 
 ```json
-{ "mcpServers": { "stackmint-memory": { "url": "https://mcp-memory.stackmint.ai/mcp/memory" } } }
+{ "mcpServers": { "stackmint-memory": { "url": "https://mcp-memory.stackmint.ai/mcp" } } }
 ```
 
 **Gemini CLI**:
@@ -26,13 +26,13 @@ gemini extensions install https://github.com/stackmint-ai/stackmint-memory-mcp
 **Claude Code**:
 
 ```sh
-claude mcp add --transport http stackmint-memory https://mcp-memory.stackmint.ai/mcp/memory
+claude mcp add --transport http stackmint-memory https://mcp-memory.stackmint.ai/mcp
 ```
 
 **OpenAI Codex**:
 
 ```sh
-codex mcp add stackmint-memory --url https://mcp-memory.stackmint.ai/mcp/memory
+codex mcp add stackmint-memory --url https://mcp-memory.stackmint.ai/mcp
 ```
 
 **VS Code, Cline and other MCP clients**: add a remote Streamable HTTP server with the URL above and complete the OAuth sign-in when the client asks.
