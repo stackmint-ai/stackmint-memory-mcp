@@ -45,6 +45,18 @@ A first sign-in creates a free Stackmint Memory account and workspace. Full setu
 - Save the decision I provide in the Decisions collection, with its source link.
 - Preview what the Commitments & Follow-up Radar Pack would add to my selected Space.
 
+## Screenshots
+
+![Claude, ChatGPT, Copilot and Cursor reading and writing the same Shared Space records, each with its source](assets/screenshots/01-shared-memory-for-every-agent.png)
+
+![Connect Claude, ChatGPT, Cursor, Codex or any MCP client with the remote URL and OAuth](assets/screenshots/02-connect-any-mcp-client.png)
+
+![Private Spaces save instantly; conflicting edits in Shared Spaces wait for named sign-off, and every write is logged](assets/screenshots/03-governed-sign-off-and-audit.png)
+
+![Seven Starter Packs with Collections, processes, dashboards and documents](assets/screenshots/04-starter-packs.png)
+
+![Free, Pro and Team plans](assets/screenshots/05-pricing.png)
+
 ## What the tools can do
 
 A connection lists only the tools its grant allows. Read-only tools declare `readOnlyHint`. Every tool that writes declares `destructiveHint`, so your assistant asks before it runs one. Publishing processes, approving protected changes and deleting records stay in the Stackmint Memory browser app.
